@@ -27,3 +27,49 @@ h1,h2,h3,.brand,.button,.price,.mock-title,.beauty-content h2{font-family:"Inter
 p,li,summary,label,input,select,textarea{font-family:"Inter",Arial,sans-serif}
 .hero h1,.solution h2,.section-head h2,.process h2,.proof h2,.contact h2,.pain h2,.pricing h2,.faq h2{letter-spacing:-.045em}
 .eyebrow,.project-top,.price-card>span{letter-spacing:.1em}
+
+/* Mobile usability hardening */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg,video,iframe{max-width:100%}
+button,a,input,select,textarea{touch-action:manipulation}
+@media(max-width:760px){
+  .site-header{padding-left:18px;padding-right:18px;gap:12px}
+  .brand{font-size:13px;letter-spacing:.045em}
+  .menu-toggle{width:44px;height:44px;display:grid;place-items:center;flex:0 0 44px}
+  .site-header nav.open{padding:18px;gap:0;box-shadow:0 12px 24px rgba(0,0,0,.08)}
+  .site-header nav.open a{padding:14px 8px;border-bottom:1px solid #e5e5df}
+  .site-header nav.open .nav-cta{margin-top:10px;text-align:center;border:0}
+  .wrap{width:calc(100% - 36px);max-width:1160px}
+  .hero{padding-top:68px;padding-bottom:70px}
+  .hero h1{font-size:clamp(40px,10.5vw,56px);line-height:1.02;overflow-wrap:break-word}
+  .hero-copy{font-size:16px;line-height:1.7}
+  .hero-actions{width:100%}
+  .hero-actions .button{width:100%;min-height:52px}
+  .pain-grid,.feature-grid,.steps,.project-grid,.testimonial-grid,.price-options,.pricing-inner{min-width:0}
+  .pain-list h3,.steps h3,.feature-grid h3{font-size:17px;line-height:1.35}
+  .section-dark,.work,.pricing{padding-top:68px;padding-bottom:68px}
+  .solution,.process,.proof,.faq{padding-top:72px;padding-bottom:72px}
+  .mock-barber,.mock-beauty{height:clamp(260px,78vw,320px)}
+  .mock-nav{padding:17px 16px;font-size:10px}
+  .mock-nav small{display:none}
+  .mock-title{font-size:clamp(42px,13vw,52px);padding:60px 0 0 22px}
+  .beauty-content{padding:58px 0 0 22px}
+  .beauty-content h2{font-size:clamp(36px,11vw,44px)}
+  .price-card{min-width:0;padding:24px 20px}
+  .price{font-size:clamp(54px,16vw,66px)}
+  .price-card li{font-size:13px;line-height:1.5}
+  .price-disclaimer{font-size:11px}
+  .contact{padding:70px 0}
+  .contact-inner>div:last-child{max-width:none}
+  .contact-inner .button{width:100%;min-height:52px}
+  .footer{padding:24px 0;line-height:1.5}
+  .footer span{max-width:100%}
+}
+@media(max-width:380px){
+  .wrap{width:calc(100% - 30px)}
+  .hero h1{font-size:clamp(38px,10vw,44px)}
+  .eyebrow{font-size:9px;letter-spacing:.09em}
+  .project-card{padding:11px}
+  .project-top{font-size:8px}
+  .price-card{padding:21px 17px}
+}
