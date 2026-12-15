@@ -1,0 +1,17 @@
+{
+  "name": "Jefferson Junior Web Studio",
+  "short_name": "Jefferson Studio",
+  "description": "Independent web design for local businesses.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f6f2",
+  "theme_color": "#171916",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
